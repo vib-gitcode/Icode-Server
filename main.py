@@ -22,9 +22,7 @@ class Item(BaseModel):
 @app.post("/send/")
 async def send_message(item: Item):
     global messageinfo
-    # Escape user input BEFORE adding your own <br> tag
-    safe_message = html.escape(item.Message)
-    messageinfo += f"{safe_message} <br>"
+    messageinfo += html.escape(item.Message) <br>"
     return {"status": "sent"}
 
 @app.get("/fetch/")
