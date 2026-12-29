@@ -22,7 +22,7 @@ class Item(BaseModel):
 @app.post("/send/")
 async def send_message(item: Item):
     global messageinfo
-    messageinfo += html.escape(item.Message) <br>"
+    messageinfo += html.escape(item.Message) + "<br>"
     return {"status": "sent"}
 
 @app.get("/fetch/")
