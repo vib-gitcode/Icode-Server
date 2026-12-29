@@ -4,7 +4,7 @@ from fastapi import FastAPI, Form
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
-messageinfo = "Sample, Message Server - Welcome To the CWC Kids Messenger Website<br>"
+messageinfo = "Sample, Message Server - Welcome To the CWC Kids Messenger Website, and please format your message like this: Your Name - Your Message<br>"
 
 app = FastAPI()
 app.add_middleware(
